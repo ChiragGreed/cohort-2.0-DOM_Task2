@@ -1,0 +1,86 @@
+@font-face {
+  font-family: font1;
+  src: url(fonts/Sallafi.otf);
+}
+@font-face {
+  font-family: font2;
+  src: url(fonts/Vintage\ Halloween\ Free.otf);
+}
+@font-face {
+  font-family: font3;
+  src: url(fonts/Amsterdam\ Handwriting.ttf);
+}
+@font-face {
+  font-family: font4;
+  src: url(fonts/Bastliga\ One.otf);
+}
+@font-face {
+  font-family: font5;
+  src: url(fonts/EagleHorizonP.ttf);
+}
+@font-face {
+  font-family: font6;
+  src: url(fonts/Hugh\ is\ Life\ Personal\ Use\ .ttf);
+}
+@font-face {
+  font-family: font7;
+  src: url(fonts/Priestacy.otf);
+}
+@font-face {
+  font-family: font8;
+  src: url(fonts/Rockybilly.ttf);
+}
+@font-face {
+  font-family: font9;
+  src: url(fonts/Sallafi.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(0, 0, 0);
+}
+
+body {
+  box-shadow: inset 0px 0px 100px rgba(255, 255, 255, 0.224);
+  overflow: hidden;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+button {
+  padding: 1em 1.2em;
+  background-color: white;
+  border: 2px solid white;
+  font-size: 1.4em;
+  font-weight: 800;
+  border-radius: 2em;
+  box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.361);
+  z-index: 4;
+}
+
+button:active {
+  cursor: pointer;
+  scale: 0.97;
+}
+
+h1 {
+  transition: 0.25s;
+}
+
+h1:hover {
+  opacity: 0.7;
+  transform: scale(1.035);
+}/*# sourceMappingURL=style.css.map */
